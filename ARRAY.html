@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Uma lista
+        const alunos = ["Vitoria","Joao","Jose","Pedro",];
+        console.log(alunos)
+
+        // Lista usando lenght
+        const numeros = ["1","2","3",]
+        numeros.sort()
+        console.log(numeros.length)
+
+        // Lista usando push
+        const cores = [];
+        cores.push("blue","red","green","yellow",);
+        console.log(cores);
+
+        // Usando o pop
+        const tirar = cores.pop(); 
+        console.log(tirar);
+        console.log(cores);
+
+        // Usando filter
+        const usuarios = [
+                {
+                    nome: "Ana"
+                },
+
+                {
+                    nome: "Vitoria"
+                },
+
+                {
+                    nome: "Joao"
+                }
+            ];
+
+        const resultado = usuarios.filter(usuario => usuario.nome === "Ana");
+
+        console.log(resultado);
+
+        // Lista usando Reduce
+        const corres = []
+        var qtd = 0;
+        const total = cores.reduce((acumulador,valor) => {} ,0);
+        console.log(total);
+
+        var numeross = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+            function buscarNumerosPares (value) {
+        if (value % 2 == 0) 
+            return value;
+            }
+        var numerosPares = numeros.filter(buscarNumerosPares);
+            console.log(numerosPares);
+
+        //Usando map
+
+        const animais = [
+            {
+                nome:"Cavalo"
+            },
+
+            {
+                nome:"Cachorro"
+            },
+
+            {
+                nome:"Gato"
+            },
+        ]
+
+            produtos.map((animais) => {
+                console.log(animais.nome);
+            })
+        
+        // Usando find
+            const alunus = [
+        {
+            nome: "Joao",
+            idade: 16,
+            nota: 8.5
+        },
+
+        {
+            nome: "Marina",
+            idade: 17,
+            nota: 9.0
+        },
+
+        {
+            nome: "Carla",
+            idade: 15,
+            nota: 7.8
+        },
+
+        {
+            nome: "Ana",
+            idade: 16,
+            nota: 8.9
+        },
+
+        {
+            nome: "Pedro",
+            idade: 17,
+            nota: 6.5
+        },
+
+        {
+            nome: "Alana",
+            idade: 15,
+            nota: 9.5
+        },
+
+        {
+            nome: "Vitoria",
+            idade: 16,
+            nota: 7.2
+        },
+
+        {
+            nome: "Dasmin",
+            idade: 17,
+            nota: 8.1
+        },
+
+        {
+            nome: "Rafaela",
+            idade: 15,
+            nota: 6.9
+        },
+
+        {
+            nome: "Sophia",
+            idade: 16,
+            nota: 9.3
+        }
+    ];
+        const aprovados = alunus.find(alunus => alunus.nota >= 8);
+
+        console.log(aprovados);
+        console.log(alunus);
+        //adicionar professores
+        const professores = [
+      
+    ];
+       professores.push(
+          {
+            nome: "Israel",
+            idade: 27,
+        },
+
+        {
+            nome: "Erisvandro",
+            idade: 37,
+        },
+
+        {
+            nome: "Virginia",
+            idade: 25,
+        },
+
+        {
+            nome: "Ze Roberto",
+            idade: 44,
+        },
+
+        {
+            nome: "Estefania",
+            idade: 47,
+        },
+
+        {
+            nome: "Amanda",
+            idade: 25,
+        },
+
+        {
+            nome: "Uenemaclim",
+            idade: 38,
+        },
+
+        {
+            nome: "Homero",
+            idade: 33,
+        },
+
+        {
+            nome: "Felizardp",
+            idade: 38,
+        },
+
+        {
+            nome: "Bruna",
+            idade: 35,
+        }
+       )
+        console.log(professores);
+
+        //Com arquivo json
+        const produtos = [
+        {
+    "nome": "Notebook",
+    "preco": 3500,
+  },
+  {
+    "nome": "Mouse",
+    "preco": 80,
+  },
+  {
+    "nome": "Teclado",
+    "preco": 150,
+  },
+  {
+    "nome": "Monitor",
+    "preco": 900,
+  },
+  {
+    "nome": "Celular da Xuxa",
+    "preco": 2500,
+  },
+  {
+    "nome": "Headset",
+    "preco": 200,
+  },
+  {
+    "nome": "Webcam 4k",
+    "preco": 300,
+  },
+  {
+    "nome": "Impressora",
+    "preco": 700,
+  },
+  {
+    "nome": "HD",
+    "preco": 450,
+  },
+  {
+    "nome": "Tablet",
+    "preco": 1800,
+  }
+        ]       
+        console.log(produtos)
+    </script>
+</body>
+</html>
